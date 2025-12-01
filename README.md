@@ -1,10 +1,11 @@
-Construction Project Tracking App – Power Apps + SharePoint Solution
-Overview
+ <u><strong>Construction Project Tracking App – Power Apps + SharePoint Solution</strong></u>
+
+## <u><strong>Overview</strong></u>
 
 The Construction Project Tracking App is a Power Apps + SharePoint solution designed to streamline project milestone tracking, vendor requests, and construction progress across multiple job sites.
 This solution supports 50+ high-rise projects and 200+ smaller projects, improving visibility and reducing delays caused by manual coordination.
 
-<u><strong>My Role</strong></u>
+## <u><strong>My Role</strong></u>
 
 
 Designed a scalable SharePoint data architecture (Projects, Vendors, Progress Logs, Site Issues)
@@ -19,7 +20,7 @@ Built real-time Power BI dashboards for executive reporting
 
 Worked closely with project managers, engineers, and procurement teams for requirement gathering, testing, and deployment
 
-Tools & Technologies
+## <u><strong>Tools & Technologies</strong></u>
 
 Power Apps (Canvas App)
 
@@ -27,7 +28,7 @@ Power Automate (Approvals, reminders, alerts)
 
 SharePoint Online (Lists, permissions, data structure)
 
-Key Features
+## <u><strong>Key Features</strong></u>
 
 Centralized tracking of project milestones, timelines, and status updates
 
@@ -41,7 +42,7 @@ Power BI dashboards showing overall project health, delays, and site performance
 
 
 
-Key Metrics & Impact
+## <u><strong>Key Metrics & Impact</strong></u>
 
 Reduced manual tracking time by 60%
 
@@ -50,7 +51,5 @@ Improved communication between project managers and job sites
 Enabled real-time visibility for executives across 50+ major construction projects
 
 Improved milestone accuracy and reduced reporting delays by 75%
-
-Power BI (Progress dashboards)
 
 Microsoft 365 (Teams, Outlook integrations)
